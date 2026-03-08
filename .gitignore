@@ -1,0 +1,4 @@
+*.out
+*.dsym
+.DS_Store
+.vscode/
