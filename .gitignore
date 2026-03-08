@@ -1,4 +1,4 @@
 *.out
-*.dsym
+*.dSYM
 .DS_Store
 .vscode/
